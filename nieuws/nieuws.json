@@ -1,7 +1,7 @@
 {
   "_uitleg": "Punten op de Legislation-pagina en kansen voor Berno, per regio (Benelux, Europe, World). Werkwijze: CLAUDE.md, sectie 'Nieuwsoverzicht'. blok: fuels, ets, benelux, wereld of tijdlijn. status punt: op-pagina, voorstel of weg; status kans: nieuw, getoond of weg. toon_voorstellen: true tot de eerste livegang van Legislation (zet-live.py zet hem dan op false). Geen opmerkingen of keuzes van Berno over kansen hierin: deze repository is openbaar.",
   "toon_voorstellen": true,
-  "laatste_check": "2026-11-20",
+  "laatste_check": "2026-12-02",
   "punten": [
     {
       "id": "sde-dac",
