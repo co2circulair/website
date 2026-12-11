@@ -37,3 +37,15 @@ Our new website is live
 
 ## item1.p.1
 The CO2CirculAir website is now live at co2circulair.com.
+
+## item3.note.1
+Example of a news item, shown on the concept version only. Not live yet.
+
+## item3.date.1
+September 2026
+
+## item3.h3.1
+Carbon Capture and Utilization symposium
+
+## item3.p.1
+CO2CirculAir was at the Carbon Capture and Utilization symposium on 22 September, with the first version of this website.
