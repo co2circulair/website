@@ -17,6 +17,18 @@ News
 ## intro.p.1
 Events, articles and progress of CO2CirculAir.
 
+## item2.note.1
+Example of a news item, shown on the concept version only. Not live yet. The issue date still has to be confirmed.
+
+## item2.date.1
+November 2026
+
+## item2.h3.1
+SMART-DAC named in the cover story of Vakblad voor de Bloemisterij
+
+## item2.p.1
+Vakblad voor de Bloemisterij, the Dutch trade magazine for floriculture, made capturing CO2 from the air its cover story (issue 23, 2026). The article follows the tests at Wageningen University &amp; Research, where a different direct air capture system is tested every six months, and names CO2CirculAir as a possible next. It also notes what sets our technology apart: the CO2 is absorbed in a liquid through a membrane and released again without heat.
+
 ## item1.date.1
 October 2026
 
